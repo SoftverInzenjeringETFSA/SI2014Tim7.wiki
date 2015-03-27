@@ -1,0 +1,1 @@
+<img src="http://www.vodovod-ogulin.hr/slike/vodovod-i-kanalizacija.gif" alt="Logo Firme">
