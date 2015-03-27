@@ -44,23 +44,28 @@ Ovaj modul pruža:
   1. Generisanje izvještaja
   2. Printanje izvještaja
   3. Konfiguracija izvještaja prema potrebi
+
 <p>Korištenjem softverskog rješenja koje vam nudimo postižete veliki broj prednosti, koje
 sa sigurnošću obećavamo.</p>
 <p>Neke od tih prednosti želimo sada navesti:</p>
-* Bolja organizacija dokumenata
-* Pregled stanja korisničkih računa
-* Brza dostupnost i na drugim mjestima
-* Jednostavan način kreiranja pisane forme
-* Lakša kontrola organizacije
-* Sigurnost podataka
-* Korisnici dolaze lahko do podataka
+<ul>
+<li>Bolja organizacija dokumenata</li>
+<li>Pregled stanja korisničkih računa</li>
+<li>Brza dostupnost i na drugim mjestima</li>
+<li>Jednostavan način kreiranja pisane forme</li>
+<li>Lakša kontrola organizacije</li>
+<li>Sigurnost podataka</li>
+<li>Korisnici dolaze lahko do podataka</li>
+</ul>
 <p>Prednosti koje se uoče nakon nekog vremena korištenja sistema:</p>
-* Jednostavna razmjena informacija
-* Analiza poslovanja
-* Dostupnost podataka u svakom trenutku
-* Manje dokumenata i obrazaca u pisanoj formi
-* Povećan profit
-* Povećane uštede
+<ul>
+<li>Jednostavna razmjena informacija</li>
+<li>Analiza poslovanja</li>
+<li>Dostupnost podataka u svakom trenutku</li>
+<li>Manje dokumenata i obrazaca u pisanoj formi</li>
+<li>Povećan profit</li>
+<li>Povećane uštede</li>
+</ul>
 <p>Zašto Se7en SOFT</p>
 <p>Se7en SOFT je softverska kompanija s 10 godina iskustva u području razvoja
 informacionih sistema za razne firme. Ogroman uspjeh smo postigli na polju razvoja
@@ -80,9 +85,12 @@ pokrivajući sve aspekte svakodnevnog poslovanja i upravljanja istim. Našim kor
 omogućavamo lakše svakodnevno izvršavanje obaveza, garanciju uspješnosti,
 jednostavnosti i praktičnosti.</p>
 <p>Pored nabrojenog, obezbjeđujemo i:</p>
-­* telefonsku podršku 24 sata na dan, sedan dana u sedmici u toku trajanja ugovora
-* ­podršku naših stručnjaka u hitnim slučajevima
-­* DODATI JOŠ JEDNU­DVIJE STAVKE
+<ul>
+<li>telefonsku podršku 24 sata na dan, sedan dana u sedmici u toku trajanja ugovora</li>
+<li>podršku naših stručnjaka u hitnim slučajevima</li>
+<li>DODATI JOŠ JEDNU­DVIJE STAVKE</li>
+</ul>
+
 <p>Naša firma je dobitnik raznih priznanja u našoj zemlji i regionu. Kompanije iz četiri
 zemlje su zadovoljne rezultatima naših stručnjaka.</p>
 Cijena softvera: 12000 KM<br>
