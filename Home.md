@@ -2,4 +2,4 @@
 <h3> Obračun kanalizacije i vode</h3>
 </div>
 ### Kratice za Projekat :
-1.  **[Intervju sa naručiocem](https://github.com/aklacar1/SI2014Tim7/wiki/Intervju-sa-naru%C4%8Diocem)**
+1.  **[Intervju sa naručiocem](https://github.com/SoftverInzenjeringETFSA/SI2014Tim7/wiki/Intervju-sa naru%C4%8Diocem)**
