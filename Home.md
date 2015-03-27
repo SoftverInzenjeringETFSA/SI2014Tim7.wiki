@@ -1,1 +1,5 @@
-Welcome to the SI2014Tim7 wiki!
+<div align="center"><h1> SI Projekat </h1> 
+<h3> Obračun kanalizacije i vode</h3>
+</div>
+### Kratice za Projekat :
+1.  **[Intervju sa naručiocem](https://github.com/aklacar1/SI2014Tim7/wiki/Intervju-sa-naru%C4%8Diocem)**
