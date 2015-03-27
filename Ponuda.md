@@ -88,7 +88,6 @@ jednostavnosti i praktičnosti.</p>
 <ul>
 <li>telefonsku podršku 24 sata na dan, sedan dana u sedmici u toku trajanja ugovora</li>
 <li>podršku naših stručnjaka u hitnim slučajevima</li>
-<li>DODATI JOŠ JEDNU­DVIJE STAVKE</li>
 </ul>
 
 <p>Naša firma je dobitnik raznih priznanja u našoj zemlji i regionu. Kompanije iz četiri
